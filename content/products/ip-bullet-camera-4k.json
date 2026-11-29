@@ -1,0 +1,72 @@
+{
+  "slug": "ip-bullet-camera-4k",
+  "published": true,
+  "order": 10,
+  "cat": "video-surveillance",
+  "icon": "camera",
+  "featured": true,
+  "name_en": "4K IP Bullet Camera",
+  "name_ar": "كاميرا بوليت شبكية بدقة 4K",
+  "kind_en": "Outdoor fixed camera",
+  "kind_ar": "كاميرا خارجية ثابتة",
+  "blurb_en": "A long-range outdoor camera for entrances, perimeters and car parks, with a motorised lens that is set once at commissioning and infrared that keeps a usable picture after dark.",
+  "blurb_ar": "كاميرا خارجية بعيدة المدى للمداخل والأسوار ومواقف السيارات، بعدسة مُحرّكة تُضبط مرة واحدة عند التشغيل، وأشعة تحت حمراء تحافظ على صورة واضحة بعد حلول الظلام.",
+  "highlights": [
+    {
+      "en": "Reads plates and faces at the gate, not just movement",
+      "ar": "تُميّز اللوحات والوجوه عند البوابة، لا الحركة فقط"
+    },
+    {
+      "en": "Holds its picture in Kuwait summer heat and glare",
+      "ar": "تحافظ على جودة الصورة في حرارة الكويت ووهجها"
+    },
+    {
+      "en": "One cable for power and video",
+      "ar": "كابل واحد للطاقة والفيديو"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Resolution",
+      "label_ar": "الدقة",
+      "value_en": "8 MP (3840 &times; 2160)",
+      "value_ar": "8 ميجابكسل (3840 &times; 2160)"
+    },
+    {
+      "label_en": "Lens",
+      "label_ar": "العدسة",
+      "value_en": "2.8&ndash;12 mm motorised varifocal",
+      "value_ar": "2.8&ndash;12 ملم متغيّرة البعد"
+    },
+    {
+      "label_en": "Night vision",
+      "label_ar": "الرؤية الليلية",
+      "value_en": "Infrared to 60 m",
+      "value_ar": "أشعة تحت حمراء حتى 60 م"
+    },
+    {
+      "label_en": "Weather rating",
+      "label_ar": "مقاومة الطقس",
+      "value_en": "IP67",
+      "value_ar": "IP67"
+    },
+    {
+      "label_en": "Power",
+      "label_ar": "التغذية",
+      "value_en": "PoE (802.3af) or 12 V DC",
+      "value_ar": "PoE (802.3af) أو 12 فولت"
+    },
+    {
+      "label_en": "Analytics",
+      "label_ar": "التحليلات",
+      "value_en": "Line crossing, intrusion, loitering",
+      "value_ar": "تجاوز خط، تسلل، تسكّع"
+    },
+    {
+      "label_en": "Local storage",
+      "label_ar": "تخزين محلي",
+      "value_en": "microSD to 256 GB",
+      "value_ar": "بطاقة microSD حتى 256 جيجابايت"
+    }
+  ]
+}

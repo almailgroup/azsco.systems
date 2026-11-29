@@ -1,0 +1,60 @@
+{
+  "slug": "tripod-turnstile",
+  "published": true,
+  "order": 120,
+  "cat": "access-control",
+  "icon": "users",
+  "featured": false,
+  "name_en": "Tripod Turnstile",
+  "name_ar": "بوابة دوّارة ثلاثية",
+  "kind_en": "Pedestrian barrier",
+  "kind_ar": "حاجز للمشاة",
+  "blurb_en": "Makes one person per credential physically true at a busy entrance, which a door alone never does. Arms drop clear on power loss so the lane becomes an exit route.",
+  "blurb_ar": "يجعل قاعدة «شخص واحد لكل تصريح» أمراً ملموساً عند المداخل المزدحمة، وهو ما لا يحقّقه الباب وحده. وتنخفض الأذرع عند انقطاع الكهرباء ليصبح الممر مخرجاً للطوارئ.",
+  "highlights": [
+    {
+      "en": "One credential, one person through",
+      "ar": "تصريح واحد، شخص واحد يعبر"
+    },
+    {
+      "en": "Arms drop clear on power loss",
+      "ar": "تنخفض الأذرع عند انقطاع الكهرباء"
+    },
+    {
+      "en": "Stainless body for lobbies and gatehouses",
+      "ar": "هيكل ستانلس للاستقبال وغرف البوابات"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Body",
+      "label_ar": "الهيكل",
+      "value_en": "304 stainless steel",
+      "value_ar": "ستانلس ستيل 304"
+    },
+    {
+      "label_en": "Throughput",
+      "label_ar": "معدل العبور",
+      "value_en": "Up to 30 people per minute",
+      "value_ar": "حتى 30 شخصاً في الدقيقة"
+    },
+    {
+      "label_en": "Direction",
+      "label_ar": "الاتجاه",
+      "value_en": "Bi-directional, configurable",
+      "value_ar": "اتجاهان، قابل للضبط"
+    },
+    {
+      "label_en": "On power loss",
+      "label_ar": "عند انقطاع الكهرباء",
+      "value_en": "Arms drop to free passage",
+      "value_ar": "تنخفض الأذرع لفتح الممر"
+    },
+    {
+      "label_en": "Integration",
+      "label_ar": "التكامل",
+      "value_en": "Accepts any standard reader",
+      "value_ar": "يقبل أي قارئ قياسي"
+    }
+  ]
+}

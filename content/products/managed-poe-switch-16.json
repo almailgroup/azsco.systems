@@ -1,0 +1,66 @@
+{
+  "slug": "managed-poe-switch-16",
+  "published": true,
+  "order": 160,
+  "cat": "radio-networking",
+  "icon": "grid",
+  "featured": false,
+  "name_en": "16-Port Managed PoE Switch",
+  "name_ar": "مبدّل شبكة مُدار بـ 16 منفذ PoE",
+  "kind_en": "Network switch",
+  "kind_ar": "مبدّل شبكة",
+  "blurb_en": "Carries power and data to cameras, readers and access panels on one cable each, and can be told to power-cycle a frozen camera remotely instead of sending someone up a ladder.",
+  "blurb_ar": "ينقل الطاقة والبيانات إلى الكاميرات والقارئات ولوحات التحكم بكابل واحد لكل جهاز، ويمكن إصدار أمر له بإعادة تشغيل كاميرا متوقفة عن بُعد بدلاً من إرسال فنّي بسلّم.",
+  "highlights": [
+    {
+      "en": "One cable carries power and data",
+      "ar": "كابل واحد ينقل الطاقة والبيانات"
+    },
+    {
+      "en": "Restart a frozen camera from the office",
+      "ar": "إعادة تشغيل كاميرا متوقفة من المكتب"
+    },
+    {
+      "en": "Keeps cameras on their own VLAN",
+      "ar": "يعزل الكاميرات على شبكة افتراضية خاصة"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "PoE ports",
+      "label_ar": "منافذ PoE",
+      "value_en": "16 &times; PoE+ (802.3at)",
+      "value_ar": "16 &times; PoE+ (802.3at)"
+    },
+    {
+      "label_en": "Uplinks",
+      "label_ar": "منافذ الربط",
+      "value_en": "2 &times; SFP gigabit",
+      "value_ar": "2 &times; SFP جيجابت"
+    },
+    {
+      "label_en": "Power budget",
+      "label_ar": "ميزانية الطاقة",
+      "value_en": "250 W total",
+      "value_ar": "250 واط إجمالاً"
+    },
+    {
+      "label_en": "Management",
+      "label_ar": "الإدارة",
+      "value_en": "VLAN, QoS, IGMP snooping",
+      "value_ar": "VLAN و QoS و IGMP"
+    },
+    {
+      "label_en": "Remote reset",
+      "label_ar": "إعادة التشغيل عن بُعد",
+      "value_en": "Per-port power cycling",
+      "value_ar": "لكل منفذ على حدة"
+    },
+    {
+      "label_en": "Mounting",
+      "label_ar": "التركيب",
+      "value_en": "1U rack mount",
+      "value_ar": "رف بارتفاع 1U"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "digital-two-way-radio",
+  "published": true,
+  "order": 130,
+  "cat": "radio-networking",
+  "icon": "headset",
+  "featured": true,
+  "name_en": "Digital Two-Way Radio",
+  "name_ar": "جهاز اتصال لاسلكي رقمي",
+  "kind_en": "Handheld radio",
+  "kind_ar": "جهاز محمول",
+  "blurb_en": "What a guard actually carries. Pressing one button reaches the whole shift at once, which a phone call cannot do, and it keeps working when the mobile network is congested or down.",
+  "blurb_ar": "الجهاز الذي يحمله الحارس فعلياً. ضغطة زر واحدة تصل إلى الوردية بأكملها، وهو ما لا تحقّقه المكالمة الهاتفية، ويستمر في العمل عند ازدحام شبكة الجوال أو تعطّلها.",
+  "highlights": [
+    {
+      "en": "One press reaches the whole shift",
+      "ar": "ضغطة واحدة تصل إلى الوردية كاملة"
+    },
+    {
+      "en": "Man-down and lone-worker alerts",
+      "ar": "تنبيهات السقوط والعامل المنفرد"
+    },
+    {
+      "en": "A full shift on one battery",
+      "ar": "وردية كاملة ببطارية واحدة"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Mode",
+      "label_ar": "النمط",
+      "value_en": "DMR Tier II and analogue",
+      "value_ar": "DMR Tier II وتناظري"
+    },
+    {
+      "label_en": "Band",
+      "label_ar": "النطاق",
+      "value_en": "UHF 400&ndash;470 MHz",
+      "value_ar": "UHF 400&ndash;470 ميجاهرتز"
+    },
+    {
+      "label_en": "Power",
+      "label_ar": "القدرة",
+      "value_en": "4 W",
+      "value_ar": "4 واط"
+    },
+    {
+      "label_en": "Channels",
+      "label_ar": "القنوات",
+      "value_en": "1,000",
+      "value_ar": "1000"
+    },
+    {
+      "label_en": "Battery life",
+      "label_ar": "عمر البطارية",
+      "value_en": "Up to 24 hours",
+      "value_ar": "حتى 24 ساعة"
+    },
+    {
+      "label_en": "Rating",
+      "label_ar": "التصنيف",
+      "value_en": "IP67, dust and water",
+      "value_ar": "IP67، غبار وماء"
+    },
+    {
+      "label_en": "Safety",
+      "label_ar": "السلامة",
+      "value_en": "Man-down and lone-worker",
+      "value_ar": "السقوط والعامل المنفرد"
+    }
+  ]
+}

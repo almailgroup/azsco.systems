@@ -1,0 +1,72 @@
+{
+  "slug": "nvr-16-channel",
+  "published": true,
+  "order": 40,
+  "cat": "video-surveillance",
+  "icon": "grid",
+  "featured": false,
+  "name_en": "16-Channel Network Video Recorder",
+  "name_ar": "مسجّل فيديو شبكي بـ 16 قناة",
+  "kind_en": "Recording and storage",
+  "kind_ar": "تسجيل وتخزين",
+  "blurb_en": "Where the footage actually lives. Sized at survey so the retention the site needs — thirty days, ninety, whatever the policy says — is still on the disk when someone comes asking for it.",
+  "blurb_ar": "المكان الذي تُحفظ فيه التسجيلات فعلياً. تُحدَّد سعته عند المعاينة بحيث تبقى مدة الاحتفاظ المطلوبة — ثلاثون يوماً أو تسعون أو ما تقتضيه السياسة — متاحة عند طلبها.",
+  "highlights": [
+    {
+      "en": "Powers the cameras as well as recording them",
+      "ar": "تغذّي الكاميرات بالطاقة إضافة إلى تسجيلها"
+    },
+    {
+      "en": "Keeps recording through a single disk failure",
+      "ar": "يواصل التسجيل رغم تعطّل قرص واحد"
+    },
+    {
+      "en": "Exports a clip with its own integrity stamp",
+      "ar": "يصدّر المقاطع مع ختم تحقّق من سلامتها"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Channels",
+      "label_ar": "القنوات",
+      "value_en": "16 IP cameras",
+      "value_ar": "16 كاميرا شبكية"
+    },
+    {
+      "label_en": "Built-in PoE",
+      "label_ar": "منافذ PoE",
+      "value_en": "16 ports",
+      "value_ar": "16 منفذاً"
+    },
+    {
+      "label_en": "Drive bays",
+      "label_ar": "أقراص التخزين",
+      "value_en": "4 bays, to 10 TB each",
+      "value_ar": "4 فتحات، حتى 10 تيرابايت لكل منها"
+    },
+    {
+      "label_en": "Redundancy",
+      "label_ar": "الحماية من الأعطال",
+      "value_en": "RAID 0 / 1 / 5 / 10",
+      "value_ar": "RAID 0 / 1 / 5 / 10"
+    },
+    {
+      "label_en": "Compression",
+      "label_ar": "الضغط",
+      "value_en": "H.265+ / H.264+",
+      "value_ar": "H.265+ / H.264+"
+    },
+    {
+      "label_en": "Output",
+      "label_ar": "المخرجات",
+      "value_en": "Dual HDMI, 4K",
+      "value_ar": "منفذا HDMI بدقة 4K"
+    },
+    {
+      "label_en": "Remote access",
+      "label_ar": "الوصول عن بُعد",
+      "value_en": "Mobile app and web client",
+      "value_ar": "تطبيق للجوال وواجهة ويب"
+    }
+  ]
+}

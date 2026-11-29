@@ -1,0 +1,72 @@
+{
+  "slug": "industrial-lte-router",
+  "published": true,
+  "order": 150,
+  "cat": "radio-networking",
+  "icon": "link",
+  "featured": false,
+  "name_en": "Industrial LTE Router",
+  "name_ar": "راوتر صناعي بشبكة LTE",
+  "kind_en": "Cellular router",
+  "kind_ar": "راوتر خلوي",
+  "blurb_en": "Puts a site online where there is no fixed line — a gatehouse, a yard, a tower under construction — and fails over to a second SIM rather than taking the cameras offline with it.",
+  "blurb_ar": "يوصل الموقع بالإنترنت حيث لا يوجد خط ثابت — غرفة بوابة أو ساحة أو برج قيد الإنشاء — وينتقل تلقائياً إلى شريحة ثانية بدلاً من أن يقطع الاتصال عن الكاميرات.",
+  "highlights": [
+    {
+      "en": "Connects a site with no fixed line",
+      "ar": "يوصل موقعاً بلا خط ثابت"
+    },
+    {
+      "en": "Second SIM takes over automatically",
+      "ar": "شريحة ثانية تتولّى الاتصال تلقائياً"
+    },
+    {
+      "en": "Rated for a hot plant room",
+      "ar": "مصنّف لغرف المعدات الحارة"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Cellular",
+      "label_ar": "الشبكة الخلوية",
+      "value_en": "4G LTE Cat 6",
+      "value_ar": "4G LTE الفئة 6"
+    },
+    {
+      "label_en": "SIM slots",
+      "label_ar": "فتحات الشرائح",
+      "value_en": "Dual SIM with auto failover",
+      "value_ar": "شريحتان مع تبديل تلقائي"
+    },
+    {
+      "label_en": "Ethernet",
+      "label_ar": "الإيثرنت",
+      "value_en": "4 &times; Gigabit",
+      "value_ar": "4 &times; جيجابت"
+    },
+    {
+      "label_en": "Wi-Fi",
+      "label_ar": "الواي فاي",
+      "value_en": "Dual-band Wi-Fi 5",
+      "value_ar": "واي فاي 5 ثنائي النطاق"
+    },
+    {
+      "label_en": "Operating range",
+      "label_ar": "نطاق التشغيل",
+      "value_en": "&minus;40 to +75 &deg;C",
+      "value_ar": "&minus;40 إلى +75 &deg;م"
+    },
+    {
+      "label_en": "Security",
+      "label_ar": "الأمان",
+      "value_en": "IPsec and OpenVPN",
+      "value_ar": "IPsec و OpenVPN"
+    },
+    {
+      "label_en": "Mounting",
+      "label_ar": "التركيب",
+      "value_en": "DIN rail",
+      "value_ar": "قضيب DIN"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "lte-network-radio",
+  "published": true,
+  "order": 140,
+  "cat": "radio-networking",
+  "icon": "route",
+  "featured": false,
+  "name_en": "LTE Network Radio",
+  "name_ar": "جهاز اتصال عبر شبكة LTE",
+  "kind_en": "Wide-area radio",
+  "kind_ar": "جهاز واسع النطاق",
+  "blurb_en": "A radio that talks over the mobile network instead of its own repeaters, so patrols spread across Kuwait stay on one talk group without a licence or a mast.",
+  "blurb_ar": "جهاز اتصال يعمل عبر شبكة الجوال بدلاً من أجهزة إعادة الإرسال الخاصة، فتبقى الدوريات المنتشرة في أنحاء الكويت على مجموعة تحدّث واحدة دون ترخيص أو برج.",
+  "highlights": [
+    {
+      "en": "Nationwide range with no repeaters to build",
+      "ar": "تغطية على مستوى البلاد دون بناء أبراج"
+    },
+    {
+      "en": "GPS puts every patrol on the map",
+      "ar": "نظام تحديد المواقع يُظهر كل دورية على الخريطة"
+    },
+    {
+      "en": "Talk groups changed from the office",
+      "ar": "تُعدَّل مجموعات التحدّث من المكتب"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Network",
+      "label_ar": "الشبكة",
+      "value_en": "4G LTE and Wi-Fi",
+      "value_ar": "4G LTE وواي فاي"
+    },
+    {
+      "label_en": "Coverage",
+      "label_ar": "التغطية",
+      "value_en": "Anywhere with carrier signal",
+      "value_ar": "أينما توفّرت تغطية المشغّل"
+    },
+    {
+      "label_en": "Talk groups",
+      "label_ar": "مجموعات التحدّث",
+      "value_en": "Unlimited, managed centrally",
+      "value_ar": "غير محدودة، تُدار مركزياً"
+    },
+    {
+      "label_en": "Location",
+      "label_ar": "الموقع",
+      "value_en": "GPS tracking",
+      "value_ar": "تتبّع عبر GPS"
+    },
+    {
+      "label_en": "Licence",
+      "label_ar": "الترخيص",
+      "value_en": "No radio licence required",
+      "value_ar": "لا يتطلب ترخيص تردد"
+    },
+    {
+      "label_en": "Rating",
+      "label_ar": "التصنيف",
+      "value_en": "IP65",
+      "value_ar": "IP65"
+    }
+  ]
+}

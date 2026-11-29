@@ -1,0 +1,60 @@
+{
+  "slug": "time-attendance-terminal",
+  "published": true,
+  "order": 110,
+  "cat": "access-control",
+  "icon": "clock",
+  "featured": false,
+  "name_en": "Time &amp; Attendance Terminal",
+  "name_ar": "جهاز حضور وانصراف",
+  "kind_en": "Attendance terminal",
+  "kind_ar": "جهاز حضور",
+  "blurb_en": "Turns the same door hardware into the attendance record payroll needs. Face recognition means staff clock in without touching anything and without handing a card to a friend at the gate.",
+  "blurb_ar": "يحوّل أجهزة الأبواب نفسها إلى سجلّ حضور يخدم الرواتب. التعرّف على الوجه يعني تسجيل الحضور دون لمس أي شيء ودون تمرير بطاقة إلى زميل عند البوابة.",
+  "highlights": [
+    {
+      "en": "Face recognition — nothing to touch or lend",
+      "ar": "تعرّف على الوجه — بلا لمس أو إعارة"
+    },
+    {
+      "en": "Exports straight into payroll",
+      "ar": "تصدير مباشر إلى نظام الرواتب"
+    },
+    {
+      "en": "Works as a door reader as well",
+      "ar": "يعمل كقارئ أبواب أيضاً"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Credentials",
+      "label_ar": "وسائل التعريف",
+      "value_en": "Face, fingerprint and card",
+      "value_ar": "الوجه والبصمة والبطاقة"
+    },
+    {
+      "label_en": "Face capacity",
+      "label_ar": "سعة الوجوه",
+      "value_en": "1,500 faces",
+      "value_ar": "1500 وجه"
+    },
+    {
+      "label_en": "Display",
+      "label_ar": "الشاشة",
+      "value_en": "4.3-inch touchscreen",
+      "value_ar": "شاشة لمس 4.3 بوصة"
+    },
+    {
+      "label_en": "Network",
+      "label_ar": "الشبكة",
+      "value_en": "TCP/IP and Wi-Fi",
+      "value_ar": "TCP/IP وواي فاي"
+    },
+    {
+      "label_en": "Export",
+      "label_ar": "التصدير",
+      "value_en": "Payroll-ready reports",
+      "value_ar": "تقارير جاهزة للرواتب"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "door-window-contact",
+  "published": true,
+  "order": 70,
+  "cat": "intrusion-fire",
+  "icon": "lock",
+  "featured": false,
+  "name_en": "Wireless Door &amp; Window Contact",
+  "name_ar": "كاشف فتح للأبواب والنوافذ لاسلكي",
+  "kind_en": "Opening detector",
+  "kind_ar": "كاشف فتح",
+  "blurb_en": "The cheapest useful thing on a perimeter: it reports the door opening at all, which is usually the first fact anyone wants. Small enough to sit on a frame without being noticed.",
+  "blurb_ar": "أبسط عنصر مفيد على المحيط: يُبلّغ عن فتح الباب أصلاً، وهي عادة أول معلومة يحتاجها أي شخص. صغير بما يكفي ليُركّب على الإطار دون أن يُلاحَظ.",
+  "highlights": [
+    {
+      "en": "Fits a frame without drilling the door",
+      "ar": "يُركّب على الإطار دون ثقب الباب"
+    },
+    {
+      "en": "Takes a wired sensor on its spare input",
+      "ar": "يقبل كاشفاً سلكياً على مدخله الإضافي"
+    },
+    {
+      "en": "Five-year battery",
+      "ar": "بطارية تدوم خمس سنوات"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Gap detection",
+      "label_ar": "مسافة الكشف",
+      "value_en": "To 20 mm",
+      "value_ar": "حتى 20 ملم"
+    },
+    {
+      "label_en": "Battery life",
+      "label_ar": "عمر البطارية",
+      "value_en": "Up to 5 years",
+      "value_ar": "حتى 5 سنوات"
+    },
+    {
+      "label_en": "Auxiliary input",
+      "label_ar": "مدخل إضافي",
+      "value_en": "One wired zone",
+      "value_ar": "منطقة سلكية واحدة"
+    },
+    {
+      "label_en": "Tamper",
+      "label_ar": "الحماية من العبث",
+      "value_en": "Case and wall tamper",
+      "value_ar": "حماية الغطاء والتثبيت"
+    },
+    {
+      "label_en": "Finish",
+      "label_ar": "اللون",
+      "value_en": "White or brown",
+      "value_ar": "أبيض أو بني"
+    }
+  ]
+}

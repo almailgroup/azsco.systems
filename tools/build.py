@@ -567,386 +567,74 @@ SECTORS = [
 # specs: (label, value) pairs, both bilingual. Values are wrapped in <span
 # dir="ltr"> by spec_value() where they are numeric, so "8 MP" and
 # "2.8-12 mm" read correctly inside Arabic.
-PRODUCTS = [
-    # ------------------------------------------------ video surveillance
-    {
-        "slug": "ip-bullet-camera-4k", "cat": "video-surveillance", "icon": "camera",
-        "featured": True,
-        "name": ("4K IP Bullet Camera", "كاميرا بوليت شبكية بدقة 4K"),
-        "kind": ("Outdoor fixed camera", "كاميرا خارجية ثابتة"),
-        "blurb": ("A long-range outdoor camera for entrances, perimeters and car parks, "
-                  "with a motorised lens that is set once at commissioning and infrared "
-                  "that keeps a usable picture after dark.",
-                  "كاميرا خارجية بعيدة المدى للمداخل والأسوار ومواقف السيارات، بعدسة "
-                  "مُحرّكة تُضبط مرة واحدة عند التشغيل، وأشعة تحت حمراء تحافظ على صورة "
-                  "واضحة بعد حلول الظلام."),
-        "highlights": [("Reads plates and faces at the gate, not just movement",
-                        "تُميّز اللوحات والوجوه عند البوابة، لا الحركة فقط"),
-                       ("Holds its picture in Kuwait summer heat and glare",
-                        "تحافظ على جودة الصورة في حرارة الكويت ووهجها"),
-                       ("One cable for power and video", "كابل واحد للطاقة والفيديو")],
-        "specs": [(("Resolution", "الدقة"), ("8 MP (3840 &times; 2160)", "8 ميجابكسل (3840 &times; 2160)")),
-                  (("Lens", "العدسة"), ("2.8&ndash;12 mm motorised varifocal", "2.8&ndash;12 ملم متغيّرة البعد")),
-                  (("Night vision", "الرؤية الليلية"), ("Infrared to 60 m", "أشعة تحت حمراء حتى 60 م")),
-                  (("Weather rating", "مقاومة الطقس"), ("IP67", "IP67")),
-                  (("Power", "التغذية"), ("PoE (802.3af) or 12 V DC", "PoE (802.3af) أو 12 فولت")),
-                  (("Analytics", "التحليلات"), ("Line crossing, intrusion, loitering", "تجاوز خط، تسلل، تسكّع")),
-                  (("Local storage", "تخزين محلي"), ("microSD to 256 GB", "بطاقة microSD حتى 256 جيجابايت"))],
-    },
-    {
-        "slug": "ip-dome-camera-4k", "cat": "video-surveillance", "icon": "camera",
-        "featured": False,
-        "name": ("4K Vandal-Resistant Dome Camera", "كاميرا قبّة مضادة للتخريب بدقة 4K"),
-        "kind": ("Indoor / outdoor dome", "كاميرا قبّة داخلية / خارجية"),
-        "blurb": ("A low-profile dome for lobbies, corridors and retail floors, in a "
-                  "housing rated to survive a deliberate kick — the usual choice where a "
-                  "camera is within reach of the public.",
-                  "كاميرا قبّة منخفضة الارتفاع للاستقبال والممرات وصالات البيع، ضمن هيكل "
-                  "مصمّم لتحمّل الضرب المتعمّد — الخيار المعتاد حيث تكون الكاميرا في "
-                  "متناول الجمهور."),
-        "highlights": [("Survives tampering where cameras are reachable",
-                        "تقاوم العبث حيث تكون الكاميرات في المتناول"),
-                       ("Wide view covers a room from one position",
-                        "زاوية واسعة تغطي الغرفة من موضع واحد"),
-                       ("Handles backlit doorways without silhouettes",
-                        "تتعامل مع المداخل ذات الإضاءة الخلفية دون ظلال")],
-        "specs": [(("Resolution", "الدقة"), ("8 MP (3840 &times; 2160)", "8 ميجابكسل (3840 &times; 2160)")),
-                  (("Lens", "العدسة"), ("2.8 mm fixed, 110&deg; view", "2.8 ملم ثابتة، زاوية 110&deg;")),
-                  (("Night vision", "الرؤية الليلية"), ("Infrared to 30 m", "أشعة تحت حمراء حتى 30 م")),
-                  (("Impact rating", "مقاومة الصدمات"), ("IK10 vandal-resistant", "IK10 مضادة للتخريب")),
-                  (("Weather rating", "مقاومة الطقس"), ("IP67", "IP67")),
-                  (("Dynamic range", "المدى الديناميكي"), ("120 dB WDR", "120 ديسيبل WDR")),
-                  (("Power", "التغذية"), ("PoE (802.3af)", "PoE (802.3af)"))],
-    },
-    {
-        "slug": "ptz-camera-25x", "cat": "video-surveillance", "icon": "eye",
-        "featured": True,
-        "name": ("PTZ Camera, 25&times; Optical Zoom", "كاميرا متحركة بتقريب بصري 25&times;"),
-        "kind": ("Pan / tilt / zoom camera", "كاميرا دوّارة بتقريب"),
-        "blurb": ("One camera covering ground that would otherwise need several — yards, "
-                  "compounds and long perimeters — and zooming in far enough to identify "
-                  "rather than merely detect. Follows a moving subject on its own.",
-                  "كاميرا واحدة تغطي مساحة كانت ستحتاج إلى عدة كاميرات — الساحات "
-                  "والمجمعات والأسوار الطويلة — وتقرّب بما يكفي للتعرّف لا للكشف فقط. "
-                  "وتتتبّع الهدف المتحرك تلقائياً."),
-        "highlights": [("Covers a whole yard from a single mast",
-                        "تغطي ساحة كاملة من عمود واحد"),
-                       ("Auto-tracks a subject once it starts moving",
-                        "تتتبّع الهدف تلقائياً بمجرد تحرّكه"),
-                       ("Presets return it to key points on alarm",
-                        "مواضع مبرمجة تعيدها إلى النقاط المهمة عند الإنذار")],
-        "specs": [(("Resolution", "الدقة"), ("4 MP", "4 ميجابكسل")),
-                  (("Optical zoom", "التقريب البصري"), ("25&times;", "25&times;")),
-                  (("Pan / tilt", "الدوران / الميل"), ("360&deg; endless pan, 90&deg; tilt", "دوران 360&deg; مستمر، ميل 90&deg;")),
-                  (("Night vision", "الرؤية الليلية"), ("Infrared to 150 m", "أشعة تحت حمراء حتى 150 م")),
-                  (("Tracking", "التتبّع"), ("Automatic subject tracking", "تتبّع تلقائي للهدف")),
-                  (("Weather rating", "مقاومة الطقس"), ("IP66", "IP66")),
-                  (("Power", "التغذية"), ("Hi-PoE (802.3bt) or 24 V AC", "Hi-PoE (802.3bt) أو 24 فولت"))],
-    },
-    {
-        "slug": "nvr-16-channel", "cat": "video-surveillance", "icon": "grid",
-        "featured": False,
-        "name": ("16-Channel Network Video Recorder", "مسجّل فيديو شبكي بـ 16 قناة"),
-        "kind": ("Recording and storage", "تسجيل وتخزين"),
-        "blurb": ("Where the footage actually lives. Sized at survey so the retention the "
-                  "site needs — thirty days, ninety, whatever the policy says — is still "
-                  "on the disk when someone comes asking for it.",
-                  "المكان الذي تُحفظ فيه التسجيلات فعلياً. تُحدَّد سعته عند المعاينة بحيث "
-                  "تبقى مدة الاحتفاظ المطلوبة — ثلاثون يوماً أو تسعون أو ما تقتضيه السياسة "
-                  "— متاحة عند طلبها."),
-        "highlights": [("Powers the cameras as well as recording them",
-                        "تغذّي الكاميرات بالطاقة إضافة إلى تسجيلها"),
-                       ("Keeps recording through a single disk failure",
-                        "يواصل التسجيل رغم تعطّل قرص واحد"),
-                       ("Exports a clip with its own integrity stamp",
-                        "يصدّر المقاطع مع ختم تحقّق من سلامتها")],
-        "specs": [(("Channels", "القنوات"), ("16 IP cameras", "16 كاميرا شبكية")),
-                  (("Built-in PoE", "منافذ PoE"), ("16 ports", "16 منفذاً")),
-                  (("Drive bays", "أقراص التخزين"), ("4 bays, to 10 TB each", "4 فتحات، حتى 10 تيرابايت لكل منها")),
-                  (("Redundancy", "الحماية من الأعطال"), ("RAID 0 / 1 / 5 / 10", "RAID 0 / 1 / 5 / 10")),
-                  (("Compression", "الضغط"), ("H.265+ / H.264+", "H.265+ / H.264+")),
-                  (("Output", "المخرجات"), ("Dual HDMI, 4K", "منفذا HDMI بدقة 4K")),
-                  (("Remote access", "الوصول عن بُعد"), ("Mobile app and web client", "تطبيق للجوال وواجهة ويب"))],
-    },
-    # ------------------------------------------------ intrusion and fire
-    {
-        "slug": "wireless-alarm-hub", "cat": "intrusion-fire", "icon": "shield",
-        "featured": True,
-        "name": ("Wireless Alarm Control Hub", "لوحة تحكم إنذار لاسلكية"),
-        "kind": ("Alarm panel", "لوحة إنذار"),
-        "blurb": ("The panel every detector reports to, and the point that reaches our "
-                  "operations room. Two independent paths out — fixed line and cellular — "
-                  "so cutting one does not silence the building.",
-                  "اللوحة التي تُبلّغ إليها جميع الكواشف، ونقطة الاتصال بغرفة العمليات "
-                  "لدينا. لها مساران مستقلان للخروج — خط ثابت وشبكة خلوية — بحيث لا يؤدي "
-                  "قطع أحدهما إلى إسكات المبنى."),
-        "highlights": [("Reports to the operations room, not just a siren",
-                        "يُبلّغ غرفة العمليات، لا صفّارة فقط"),
-                       ("Stays online on cellular if the line is cut",
-                        "يبقى متصلاً عبر الشبكة الخلوية إذا قُطع الخط"),
-                       ("Runs through a power cut on its own battery",
-                        "يعمل أثناء انقطاع الكهرباء ببطاريته")],
-        "specs": [(("Devices supported", "عدد الأجهزة"), ("Up to 100", "حتى 100 جهاز")),
-                  (("Radio range", "مدى الإرسال"), ("To 2,000 m open ground", "حتى 2000 م في الأماكن المفتوحة")),
-                  (("Connectivity", "الاتصال"), ("Ethernet plus dual SIM LTE", "إيثرنت مع شريحتي LTE")),
-                  (("Battery backup", "البطارية الاحتياطية"), ("Up to 16 hours", "حتى 16 ساعة")),
-                  (("Partitions", "الأقسام"), ("Up to 9 independent groups", "حتى 9 مجموعات مستقلة")),
-                  (("Reporting", "الإبلاغ"), ("Monitoring centre and mobile app", "مركز المراقبة وتطبيق الجوال"))],
-    },
-    {
-        "slug": "wireless-motion-detector", "cat": "intrusion-fire", "icon": "target",
-        "featured": False,
-        "name": ("Wireless Motion Detector", "كاشف حركة لاسلكي"),
-        "kind": ("Intrusion detector", "كاشف تسلل"),
-        "blurb": ("Covers a room and calls the hub the moment someone is in it out of "
-                  "hours. Tuned to ignore a cat or a small dog, so a site with animals is "
-                  "not woken by its own alarm every night.",
-                  "يغطي الغرفة ويُبلّغ اللوحة فور دخول أحد إليها خارج أوقات العمل. مضبوط "
-                  "لتجاهل القطط والكلاب الصغيرة، فلا يوقَظ الموقع الذي فيه حيوانات بإنذاره "
-                  "كل ليلة."),
-        "highlights": [("No cabling through finished walls",
-                        "بلا تمديدات في الجدران المشطّبة"),
-                       ("Ignores pets under 20 kg", "يتجاهل الحيوانات دون 20 كجم"),
-                       ("Reports its own battery before it dies",
-                        "يُبلّغ عن بطاريته قبل نفادها")],
-        "specs": [(("Detection range", "مدى الكشف"), ("12 m, 88&deg; field", "12 م، مجال 88&deg;")),
-                  (("Pet immunity", "مناعة الحيوانات"), ("Animals to 20 kg", "حيوانات حتى 20 كجم")),
-                  (("Battery life", "عمر البطارية"), ("Up to 5 years", "حتى 5 سنوات")),
-                  (("Tamper", "الحماية من العبث"), ("Case and wall tamper", "حماية الغطاء والتثبيت")),
-                  (("Mounting", "التركيب"), ("Wall or corner bracket", "حامل جداري أو ركني"))],
-    },
-    {
-        "slug": "door-window-contact", "cat": "intrusion-fire", "icon": "lock",
-        "featured": False,
-        "name": ("Wireless Door &amp; Window Contact", "كاشف فتح للأبواب والنوافذ لاسلكي"),
-        "kind": ("Opening detector", "كاشف فتح"),
-        "blurb": ("The cheapest useful thing on a perimeter: it reports the door opening "
-                  "at all, which is usually the first fact anyone wants. Small enough to "
-                  "sit on a frame without being noticed.",
-                  "أبسط عنصر مفيد على المحيط: يُبلّغ عن فتح الباب أصلاً، وهي عادة أول "
-                  "معلومة يحتاجها أي شخص. صغير بما يكفي ليُركّب على الإطار دون أن يُلاحَظ."),
-        "highlights": [("Fits a frame without drilling the door",
-                        "يُركّب على الإطار دون ثقب الباب"),
-                       ("Takes a wired sensor on its spare input",
-                        "يقبل كاشفاً سلكياً على مدخله الإضافي"),
-                       ("Five-year battery", "بطارية تدوم خمس سنوات")],
-        "specs": [(("Gap detection", "مسافة الكشف"), ("To 20 mm", "حتى 20 ملم")),
-                  (("Battery life", "عمر البطارية"), ("Up to 5 years", "حتى 5 سنوات")),
-                  (("Auxiliary input", "مدخل إضافي"), ("One wired zone", "منطقة سلكية واحدة")),
-                  (("Tamper", "الحماية من العبث"), ("Case and wall tamper", "حماية الغطاء والتثبيت")),
-                  (("Finish", "اللون"), ("White or brown", "أبيض أو بني"))],
-    },
-    {
-        "slug": "smoke-heat-detector", "cat": "intrusion-fire", "icon": "flame",
-        "featured": True,
-        "name": ("Wireless Smoke &amp; Heat Detector", "كاشف دخان وحرارة لاسلكي"),
-        "kind": ("Fire detector", "كاشف حريق"),
-        "blurb": ("Two ways of noticing a fire in one device — smoke, and a rise in "
-                  "temperature — because each misses fires the other catches. Sounds the "
-                  "whole set at once, not just the one that tripped.",
-                  "طريقتان لاكتشاف الحريق في جهاز واحد — الدخان وارتفاع الحرارة — لأن كلاً "
-                  "منهما يفوته ما يكتشفه الآخر. ويُطلق الإنذار في جميع الكواشف معاً، لا في "
-                  "الذي رصد الحريق فقط."),
-        "highlights": [("Smoke and heat sensing in one unit",
-                        "استشعار الدخان والحرارة في وحدة واحدة"),
-                       ("All detectors sound together", "تُطلق جميع الكواشف الإنذار معاً"),
-                       ("Alerts the phone as well as the room",
-                        "ينبّه الهاتف كما ينبّه الغرفة")],
-        "specs": [(("Sensors", "المستشعرات"), ("Optical smoke plus 60 &deg;C heat", "دخان بصري مع حرارة 60 &deg;م")),
-                  (("Sounder", "الصفّارة"), ("85 dB at 3 m", "85 ديسيبل على بُعد 3 م")),
-                  (("Interlink", "الترابط"), ("All detectors sound together", "إطلاق متزامن لجميع الكواشف")),
-                  (("Battery life", "عمر البطارية"), ("Up to 4 years", "حتى 4 سنوات")),
-                  (("Self-test", "الفحص الذاتي"), ("Automatic, reports faults", "تلقائي، ويُبلّغ عن الأعطال"))],
-    },
-    # ------------------------------------------------ access control
-    {
-        "slug": "four-door-controller", "cat": "access-control", "icon": "cog",
-        "featured": True,
-        "name": ("Four-Door Access Controller", "لوحة تحكم بالدخول لأربعة أبواب"),
-        "kind": ("Door controller", "لوحة تحكم بالأبواب"),
-        "blurb": ("The panel that decides whether a door opens. Keeps its rules and its "
-                  "event log locally, so the doors carry on working correctly when the "
-                  "network or the server is down.",
-                  "اللوحة التي تقرّر ما إذا كان الباب سيُفتح. تحتفظ بالصلاحيات وسجلّ "
-                  "الأحداث محلياً، فتستمر الأبواب في العمل بشكل صحيح عند تعطّل الشبكة أو "
-                  "الخادم."),
-        "highlights": [("Doors keep working if the network drops",
-                        "تستمر الأبواب في العمل عند انقطاع الشبكة"),
-                       ("Releases every door on a fire alarm",
-                        "يفتح جميع الأبواب عند إنذار الحريق"),
-                       ("Encrypted reader wiring (OSDP)",
-                        "توصيل مشفّر للقارئات (OSDP)")],
-        "specs": [(("Doors", "الأبواب"), ("4 doors, 8 readers", "4 أبواب، 8 قارئات")),
-                  (("Cardholders", "حاملو البطاقات"), ("Up to 100,000", "حتى 100,000")),
-                  (("Event buffer", "سجلّ الأحداث"), ("300,000 events offline", "300,000 حدث دون اتصال")),
-                  (("Reader protocol", "بروتوكول القارئ"), ("OSDP and Wiegand", "OSDP و Wiegand")),
-                  (("Network", "الشبكة"), ("TCP/IP", "TCP/IP")),
-                  (("Fire interface", "واجهة الحريق"), ("Fail-safe release input", "مدخل فتح عند الإنذار")),
-                  (("Power", "التغذية"), ("12 V DC with battery backup", "12 فولت مع بطارية احتياطية"))],
-    },
-    {
-        "slug": "fingerprint-card-reader", "cat": "access-control", "icon": "check",
-        "featured": False,
-        "name": ("Fingerprint &amp; Card Reader", "قارئ بصمة وبطاقة"),
-        "kind": ("Door reader", "قارئ أبواب"),
-        "blurb": ("A reader for doors where a borrowed card is a real risk. Takes a "
-                  "fingerprint, a card, or both together where the area warrants it, and "
-                  "is rated for an outdoor doorway.",
-                  "قارئ للأبواب التي تشكّل فيها البطاقة المُعارة خطراً فعلياً. يقبل البصمة "
-                  "أو البطاقة أو كليهما معاً حيث تستدعي المنطقة ذلك، وهو مصنّف للاستخدام "
-                  "في المداخل الخارجية."),
-        "highlights": [("A fingerprint cannot be lent to a colleague",
-                        "لا يمكن إعارة البصمة لزميل"),
-                       ("Card and fingerprint together for sensitive doors",
-                        "بطاقة وبصمة معاً للأبواب الحسّاسة"),
-                       ("Rated for an outdoor doorway", "مصنّف للمداخل الخارجية")],
-        "specs": [(("Fingerprint capacity", "سعة البصمات"), ("3,000 templates", "3000 بصمة")),
-                  (("Card types", "أنواع البطاقات"), ("MIFARE and DESFire", "MIFARE و DESFire")),
-                  (("Verification", "التحقق"), ("Under 1 second", "أقل من ثانية")),
-                  (("Protocol", "البروتوكول"), ("OSDP or Wiegand", "OSDP أو Wiegand")),
-                  (("Weather rating", "مقاومة الطقس"), ("IP65", "IP65"))],
-    },
-    {
-        "slug": "time-attendance-terminal", "cat": "access-control", "icon": "clock",
-        "featured": False,
-        "name": ("Time &amp; Attendance Terminal", "جهاز حضور وانصراف"),
-        "kind": ("Attendance terminal", "جهاز حضور"),
-        "blurb": ("Turns the same door hardware into the attendance record payroll needs. "
-                  "Face recognition means staff clock in without touching anything and "
-                  "without handing a card to a friend at the gate.",
-                  "يحوّل أجهزة الأبواب نفسها إلى سجلّ حضور يخدم الرواتب. التعرّف على الوجه "
-                  "يعني تسجيل الحضور دون لمس أي شيء ودون تمرير بطاقة إلى زميل عند البوابة."),
-        "highlights": [("Face recognition — nothing to touch or lend",
-                        "تعرّف على الوجه — بلا لمس أو إعارة"),
-                       ("Exports straight into payroll", "تصدير مباشر إلى نظام الرواتب"),
-                       ("Works as a door reader as well",
-                        "يعمل كقارئ أبواب أيضاً")],
-        "specs": [(("Credentials", "وسائل التعريف"), ("Face, fingerprint and card", "الوجه والبصمة والبطاقة")),
-                  (("Face capacity", "سعة الوجوه"), ("1,500 faces", "1500 وجه")),
-                  (("Display", "الشاشة"), ("4.3-inch touchscreen", "شاشة لمس 4.3 بوصة")),
-                  (("Network", "الشبكة"), ("TCP/IP and Wi-Fi", "TCP/IP وواي فاي")),
-                  (("Export", "التصدير"), ("Payroll-ready reports", "تقارير جاهزة للرواتب"))],
-    },
-    {
-        "slug": "tripod-turnstile", "cat": "access-control", "icon": "users",
-        "featured": False,
-        "name": ("Tripod Turnstile", "بوابة دوّارة ثلاثية"),
-        "kind": ("Pedestrian barrier", "حاجز للمشاة"),
-        "blurb": ("Makes one person per credential physically true at a busy entrance, "
-                  "which a door alone never does. Arms drop clear on power loss so the "
-                  "lane becomes an exit route.",
-                  "يجعل قاعدة «شخص واحد لكل تصريح» أمراً ملموساً عند المداخل المزدحمة، "
-                  "وهو ما لا يحقّقه الباب وحده. وتنخفض الأذرع عند انقطاع الكهرباء ليصبح "
-                  "الممر مخرجاً للطوارئ."),
-        "highlights": [("One credential, one person through",
-                        "تصريح واحد، شخص واحد يعبر"),
-                       ("Arms drop clear on power loss", "تنخفض الأذرع عند انقطاع الكهرباء"),
-                       ("Stainless body for lobbies and gatehouses",
-                        "هيكل ستانلس للاستقبال وغرف البوابات")],
-        "specs": [(("Body", "الهيكل"), ("304 stainless steel", "ستانلس ستيل 304")),
-                  (("Throughput", "معدل العبور"), ("Up to 30 people per minute", "حتى 30 شخصاً في الدقيقة")),
-                  (("Direction", "الاتجاه"), ("Bi-directional, configurable", "اتجاهان، قابل للضبط")),
-                  (("On power loss", "عند انقطاع الكهرباء"), ("Arms drop to free passage", "تنخفض الأذرع لفتح الممر")),
-                  (("Integration", "التكامل"), ("Accepts any standard reader", "يقبل أي قارئ قياسي"))],
-    },
-    # ------------------------------------------------ radio and networking
-    {
-        "slug": "digital-two-way-radio", "cat": "radio-networking", "icon": "headset",
-        "featured": True,
-        "name": ("Digital Two-Way Radio", "جهاز اتصال لاسلكي رقمي"),
-        "kind": ("Handheld radio", "جهاز محمول"),
-        "blurb": ("What a guard actually carries. Pressing one button reaches the whole "
-                  "shift at once, which a phone call cannot do, and it keeps working when "
-                  "the mobile network is congested or down.",
-                  "الجهاز الذي يحمله الحارس فعلياً. ضغطة زر واحدة تصل إلى الوردية بأكملها، "
-                  "وهو ما لا تحقّقه المكالمة الهاتفية، ويستمر في العمل عند ازدحام شبكة "
-                  "الجوال أو تعطّلها."),
-        "highlights": [("One press reaches the whole shift",
-                        "ضغطة واحدة تصل إلى الوردية كاملة"),
-                       ("Man-down and lone-worker alerts",
-                        "تنبيهات السقوط والعامل المنفرد"),
-                       ("A full shift on one battery", "وردية كاملة ببطارية واحدة")],
-        "specs": [(("Mode", "النمط"), ("DMR Tier II and analogue", "DMR Tier II وتناظري")),
-                  (("Band", "النطاق"), ("UHF 400&ndash;470 MHz", "UHF 400&ndash;470 ميجاهرتز")),
-                  (("Power", "القدرة"), ("4 W", "4 واط")),
-                  (("Channels", "القنوات"), ("1,000", "1000")),
-                  (("Battery life", "عمر البطارية"), ("Up to 24 hours", "حتى 24 ساعة")),
-                  (("Rating", "التصنيف"), ("IP67, dust and water", "IP67، غبار وماء")),
-                  (("Safety", "السلامة"), ("Man-down and lone-worker", "السقوط والعامل المنفرد"))],
-    },
-    {
-        "slug": "lte-network-radio", "cat": "radio-networking", "icon": "route",
-        "featured": False,
-        "name": ("LTE Network Radio", "جهاز اتصال عبر شبكة LTE"),
-        "kind": ("Wide-area radio", "جهاز واسع النطاق"),
-        "blurb": ("A radio that talks over the mobile network instead of its own "
-                  "repeaters, so patrols spread across Kuwait stay on one talk group "
-                  "without a licence or a mast.",
-                  "جهاز اتصال يعمل عبر شبكة الجوال بدلاً من أجهزة إعادة الإرسال الخاصة، "
-                  "فتبقى الدوريات المنتشرة في أنحاء الكويت على مجموعة تحدّث واحدة دون "
-                  "ترخيص أو برج."),
-        "highlights": [("Nationwide range with no repeaters to build",
-                        "تغطية على مستوى البلاد دون بناء أبراج"),
-                       ("GPS puts every patrol on the map",
-                        "نظام تحديد المواقع يُظهر كل دورية على الخريطة"),
-                       ("Talk groups changed from the office",
-                        "تُعدَّل مجموعات التحدّث من المكتب")],
-        "specs": [(("Network", "الشبكة"), ("4G LTE and Wi-Fi", "4G LTE وواي فاي")),
-                  (("Coverage", "التغطية"), ("Anywhere with carrier signal", "أينما توفّرت تغطية المشغّل")),
-                  (("Talk groups", "مجموعات التحدّث"), ("Unlimited, managed centrally", "غير محدودة، تُدار مركزياً")),
-                  (("Location", "الموقع"), ("GPS tracking", "تتبّع عبر GPS")),
-                  (("Licence", "الترخيص"), ("No radio licence required", "لا يتطلب ترخيص تردد")),
-                  (("Rating", "التصنيف"), ("IP65", "IP65"))],
-    },
-    {
-        "slug": "industrial-lte-router", "cat": "radio-networking", "icon": "link",
-        "featured": False,
-        "name": ("Industrial LTE Router", "راوتر صناعي بشبكة LTE"),
-        "kind": ("Cellular router", "راوتر خلوي"),
-        "blurb": ("Puts a site online where there is no fixed line — a gatehouse, a yard, "
-                  "a tower under construction — and fails over to a second SIM rather than "
-                  "taking the cameras offline with it.",
-                  "يوصل الموقع بالإنترنت حيث لا يوجد خط ثابت — غرفة بوابة أو ساحة أو برج "
-                  "قيد الإنشاء — وينتقل تلقائياً إلى شريحة ثانية بدلاً من أن يقطع الاتصال "
-                  "عن الكاميرات."),
-        "highlights": [("Connects a site with no fixed line",
-                        "يوصل موقعاً بلا خط ثابت"),
-                       ("Second SIM takes over automatically",
-                        "شريحة ثانية تتولّى الاتصال تلقائياً"),
-                       ("Rated for a hot plant room", "مصنّف لغرف المعدات الحارة")],
-        "specs": [(("Cellular", "الشبكة الخلوية"), ("4G LTE Cat 6", "4G LTE الفئة 6")),
-                  (("SIM slots", "فتحات الشرائح"), ("Dual SIM with auto failover", "شريحتان مع تبديل تلقائي")),
-                  (("Ethernet", "الإيثرنت"), ("4 &times; Gigabit", "4 &times; جيجابت")),
-                  (("Wi-Fi", "الواي فاي"), ("Dual-band Wi-Fi 5", "واي فاي 5 ثنائي النطاق")),
-                  (("Operating range", "نطاق التشغيل"), ("&minus;40 to +75 &deg;C", "&minus;40 إلى +75 &deg;م")),
-                  (("Security", "الأمان"), ("IPsec and OpenVPN", "IPsec و OpenVPN")),
-                  (("Mounting", "التركيب"), ("DIN rail", "قضيب DIN"))],
-    },
-    {
-        "slug": "managed-poe-switch-16", "cat": "radio-networking", "icon": "grid",
-        "featured": False,
-        "name": ("16-Port Managed PoE Switch", "مبدّل شبكة مُدار بـ 16 منفذ PoE"),
-        "kind": ("Network switch", "مبدّل شبكة"),
-        "blurb": ("Carries power and data to cameras, readers and access panels on one "
-                  "cable each, and can be told to power-cycle a frozen camera remotely "
-                  "instead of sending someone up a ladder.",
-                  "ينقل الطاقة والبيانات إلى الكاميرات والقارئات ولوحات التحكم بكابل واحد "
-                  "لكل جهاز، ويمكن إصدار أمر له بإعادة تشغيل كاميرا متوقفة عن بُعد بدلاً من "
-                  "إرسال فنّي بسلّم."),
-        "highlights": [("One cable carries power and data",
-                        "كابل واحد ينقل الطاقة والبيانات"),
-                       ("Restart a frozen camera from the office",
-                        "إعادة تشغيل كاميرا متوقفة من المكتب"),
-                       ("Keeps cameras on their own VLAN",
-                        "يعزل الكاميرات على شبكة افتراضية خاصة")],
-        "specs": [(("PoE ports", "منافذ PoE"), ("16 &times; PoE+ (802.3at)", "16 &times; PoE+ (802.3at)")),
-                  (("Uplinks", "منافذ الربط"), ("2 &times; SFP gigabit", "2 &times; SFP جيجابت")),
-                  (("Power budget", "ميزانية الطاقة"), ("250 W total", "250 واط إجمالاً")),
-                  (("Management", "الإدارة"), ("VLAN, QoS, IGMP snooping", "VLAN و QoS و IGMP")),
-                  (("Remote reset", "إعادة التشغيل عن بُعد"), ("Per-port power cycling", "لكل منفذ على حدة")),
-                  (("Mounting", "التركيب"), ("1U rack mount", "رف بارتفاع 1U"))],
-    },
-]
+# ----------------------------------------------------------------- products
+# Products used to be written out here as Python. They now live as one JSON
+# file per product under content/products/, so the editor at /admin/ can add
+# and change them through GitHub without anyone opening this file.
+#
+# load_products rebuilds exactly the structure the rest of this file already
+# expects -- (en, ar) tuples, highlights as a list of pairs, specs as a list of
+# (label-pair, value-pair) -- so nothing downstream had to change when the
+# content moved. That is what makes the migration safe to verify: the generated
+# pages are byte-identical to the ones the hardcoded list produced.
+PRODUCTS_DIR = os.path.join(OUT, "content", "products")
+
+
+def _pair(entry, key):
+    """A bilingual field stored flat as <key>_en / <key>_ar, back as a tuple.
+    Arabic falls back to English so a half-translated product still builds."""
+    en = (entry.get(key + "_en") or "").strip()
+    ar = (entry.get(key + "_ar") or "").strip() or en
+    return (en, ar)
+
+
+def load_products():
+    """Every published product, in `order` then slug.
+
+    A file that will not parse is skipped with a message rather than failing
+    the build: one malformed product should cost that product, not the site.
+    tools/verify.py is what turns it into a hard error before anything is
+    published.
+    """
+    if not os.path.isdir(PRODUCTS_DIR):
+        return []
+    items = []
+    for fname in sorted(os.listdir(PRODUCTS_DIR)):
+        if not fname.endswith(".json"):
+            continue
+        path = os.path.join(PRODUCTS_DIR, fname)
+        try:
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+        except (OSError, ValueError) as err:
+            print(f"  skipped {fname}: {err}")
+            continue
+        if not data.get("published", True):
+            continue
+        slug = (data.get("slug") or os.path.splitext(fname)[0]).strip()
+        if not slug or not (data.get("name_en") or "").strip():
+            print(f"  skipped {fname}: needs a slug and an English name")
+            continue
+        items.append({
+            "slug": slug,
+            "cat": data.get("cat", ""),
+            "icon": data.get("icon") or "shield",
+            "featured": bool(data.get("featured", False)),
+            "order": data.get("order", 999),
+            "name": _pair(data, "name"),
+            "kind": _pair(data, "kind"),
+            "blurb": _pair(data, "blurb"),
+            "highlights": [(_pair(h, "")[0] or h.get("en", ""), h.get("ar") or h.get("en", ""))
+                           for h in (data.get("highlights") or []) if isinstance(h, dict)],
+            "specs": [((sp.get("label_en", ""), sp.get("label_ar") or sp.get("label_en", "")),
+                       (sp.get("value_en", ""), sp.get("value_ar") or sp.get("value_en", "")))
+                      for sp in (data.get("specs") or []) if isinstance(sp, dict)],
+        })
+    items.sort(key=lambda d: (d["order"], d["slug"]))
+    return items
+
+
+PRODUCTS = load_products()
 
 PROD_BY_SLUG = {p["slug"]: p for p in PRODUCTS}
 
@@ -2738,23 +2426,104 @@ def sync_backend_prompt():
     return changed
 
 
+# Pages whose bytes actually changed on this run, so the sitemap can date a
+# page by when it really changed rather than by when the build happened to run.
+CHANGED_PAGES = set()
+
+
+def write_if_changed(full_path, text):
+    """Writes only when the content differs. Rewriting an identical file shows
+    up as a change in git -- which, with a CMS committing on every save, means
+    a noise commit each time and search engines being told the whole site
+    changed when nothing did."""
+    try:
+        with open(full_path, encoding="utf-8") as fh:
+            if fh.read() == text:
+                return False
+    except OSError:
+        pass
+    os.makedirs(os.path.dirname(full_path) or OUT, exist_ok=True)
+    with open(full_path, "w", encoding="utf-8") as fh:
+        fh.write(text)
+    return True
+
+
+def existing_lastmod():
+    """lastmod per URL from the sitemap already on disk, so a page that did not
+    change keeps the date it genuinely last changed."""
+    dates = {}
+    try:
+        with open(os.path.join(OUT, "sitemap.xml"), encoding="utf-8") as fh:
+            xml = fh.read()
+    except OSError:
+        return dates
+    for block in xml.split("<url>")[1:]:
+        loc = block.split("<loc>")[1].split("</loc>")[0] if "<loc>" in block else None
+        mod = block.split("<lastmod>")[1].split("</lastmod>")[0] if "<lastmod>" in block else None
+        if loc and mod:
+            dates[loc] = mod
+    return dates
+
+
+CMS_CONFIG = os.path.join("admin", "config.yml")
+CMS_CAT_BEGIN = "        # CMS-CATEGORIES:BEGIN"
+CMS_CAT_END = "        # CMS-CATEGORIES:END"
+
+
+def sync_cms_categories():
+    """Writes CATEGORIES into the editor's category dropdown.
+
+    The editor offering a category the site cannot render would drop that
+    product out of the catalogue with nothing appearing to be wrong, so the
+    two lists are generated from one place rather than kept in step by hand.
+    """
+    path = os.path.join(OUT, CMS_CONFIG)
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding="utf-8") as fh:
+        src = fh.read()
+    head, mark, rest = src.partition(CMS_CAT_BEGIN)
+    if not mark:
+        return False
+    _, mark, tail = rest.partition(CMS_CAT_END)
+    if not mark:
+        raise SystemExit(f"{CMS_CONFIG}: missing {CMS_CAT_END} marker")
+    rows = "\n".join(
+        "          - {{label: '{l}', value: {v}}}".format(
+            l=html.unescape(c["name"][0]).replace("'", "''"), v=c["slug"])
+        for c in CATEGORIES)
+    block = (CMS_CAT_BEGIN + " -- generated by tools/build.py; do not edit by\n"
+             "        # hand. Edit CATEGORIES there and rebuild, so the list the editor\n"
+             "        # offers can never drift from the list the site can render.\n"
+             "        options:\n" + rows + "\n" + CMS_CAT_END)
+    out = head + block + tail
+    if out == src:
+        return False
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(out)
+    return True
+
+
 def write_sitemap():
     """Built from the pages that exist, with an alternate for each language."""
     today = datetime.date.today().isoformat()
+    previous = existing_lastmod()
     rows = []
     for fname, priority in SITEMAP_PRIORITY.items():
         for lang in LANGS:
             alts = "".join(
                 f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{canonical(l, fname)}"/>'
                 for l in LANGS)
-            rows.append(f'  <url>\n    <loc>{canonical(lang, fname)}</loc>{alts}\n'
-                        f'    <lastmod>{today}</lastmod>\n    <priority>{priority}</priority>\n  </url>')
+            loc = canonical(lang, fname)
+            # A page that did not change keeps the date it last did.
+            stamp = today if (lang, fname) in CHANGED_PAGES else previous.get(loc, today)
+            rows.append(f'  <url>\n    <loc>{loc}</loc>{alts}\n'
+                        f'    <lastmod>{stamp}</lastmod>\n    <priority>{priority}</priority>\n  </url>')
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
            '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + "\n".join(rows) + "\n</urlset>\n")
-    with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
-        fh.write(xml)
+    write_if_changed(os.path.join(OUT, "sitemap.xml"), xml)
     return len(rows)
 
 def write_redirect(out_path, target_url, lang="en"):
@@ -2778,10 +2547,7 @@ def write_redirect(out_path, target_url, lang="en"):
 </body>
 </html>
 '''
-    full = os.path.join(OUT, out_path)
-    os.makedirs(os.path.dirname(full) or OUT, exist_ok=True)
-    with open(full, "w", encoding="utf-8") as fh:
-        fh.write(html)
+    write_if_changed(os.path.join(OUT, out_path), html)
 
 
 if __name__ == "__main__":
@@ -2800,13 +2566,12 @@ if __name__ == "__main__":
         build_privacy(lang)
         build_404(lang)
 
-    for (lang, fname), html in PAGES.items():
-        out_path = out_file_for(lang, fname)
-        full = os.path.join(OUT, out_path)
-        os.makedirs(os.path.dirname(full) or OUT, exist_ok=True)
-        with open(full, "w", encoding="utf-8") as fh:
-            fh.write(html)
-    print("wrote", len(PAGES), "pages")
+    # Not named "html": that would shadow the html module at module scope for
+    # everything that runs after this loop.
+    for (lang, fname), markup in PAGES.items():
+        if write_if_changed(os.path.join(OUT, out_file_for(lang, fname)), markup):
+            CHANGED_PAGES.add((lang, fname))
+    print(f"{len(CHANGED_PAGES)} page(s) changed, {len(PAGES) - len(CHANGED_PAGES)} unchanged")
 
     # The services site this replaced lived at these addresses. They are kept
     # as redirects to the nearest page here rather than left to 404, so an
@@ -2839,3 +2604,4 @@ if __name__ == "__main__":
     print("wrote sitemap.xml with", write_sitemap(), "urls")
     synced = sync_backend_prompt()
     print("backend prompt:", ", ".join(synced) if synced else "already in sync")
+    print("cms categories:", "rewritten" if sync_cms_categories() else "already in sync")

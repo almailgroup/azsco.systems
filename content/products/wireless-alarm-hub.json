@@ -1,0 +1,66 @@
+{
+  "slug": "wireless-alarm-hub",
+  "published": true,
+  "order": 50,
+  "cat": "intrusion-fire",
+  "icon": "shield",
+  "featured": true,
+  "name_en": "Wireless Alarm Control Hub",
+  "name_ar": "لوحة تحكم إنذار لاسلكية",
+  "kind_en": "Alarm panel",
+  "kind_ar": "لوحة إنذار",
+  "blurb_en": "The panel every detector reports to, and the point that reaches our operations room. Two independent paths out — fixed line and cellular — so cutting one does not silence the building.",
+  "blurb_ar": "اللوحة التي تُبلّغ إليها جميع الكواشف، ونقطة الاتصال بغرفة العمليات لدينا. لها مساران مستقلان للخروج — خط ثابت وشبكة خلوية — بحيث لا يؤدي قطع أحدهما إلى إسكات المبنى.",
+  "highlights": [
+    {
+      "en": "Reports to the operations room, not just a siren",
+      "ar": "يُبلّغ غرفة العمليات، لا صفّارة فقط"
+    },
+    {
+      "en": "Stays online on cellular if the line is cut",
+      "ar": "يبقى متصلاً عبر الشبكة الخلوية إذا قُطع الخط"
+    },
+    {
+      "en": "Runs through a power cut on its own battery",
+      "ar": "يعمل أثناء انقطاع الكهرباء ببطاريته"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Devices supported",
+      "label_ar": "عدد الأجهزة",
+      "value_en": "Up to 100",
+      "value_ar": "حتى 100 جهاز"
+    },
+    {
+      "label_en": "Radio range",
+      "label_ar": "مدى الإرسال",
+      "value_en": "To 2,000 m open ground",
+      "value_ar": "حتى 2000 م في الأماكن المفتوحة"
+    },
+    {
+      "label_en": "Connectivity",
+      "label_ar": "الاتصال",
+      "value_en": "Ethernet plus dual SIM LTE",
+      "value_ar": "إيثرنت مع شريحتي LTE"
+    },
+    {
+      "label_en": "Battery backup",
+      "label_ar": "البطارية الاحتياطية",
+      "value_en": "Up to 16 hours",
+      "value_ar": "حتى 16 ساعة"
+    },
+    {
+      "label_en": "Partitions",
+      "label_ar": "الأقسام",
+      "value_en": "Up to 9 independent groups",
+      "value_ar": "حتى 9 مجموعات مستقلة"
+    },
+    {
+      "label_en": "Reporting",
+      "label_ar": "الإبلاغ",
+      "value_en": "Monitoring centre and mobile app",
+      "value_ar": "مركز المراقبة وتطبيق الجوال"
+    }
+  ]
+}

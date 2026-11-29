@@ -1,0 +1,60 @@
+{
+  "slug": "wireless-motion-detector",
+  "published": true,
+  "order": 60,
+  "cat": "intrusion-fire",
+  "icon": "target",
+  "featured": false,
+  "name_en": "Wireless Motion Detector",
+  "name_ar": "كاشف حركة لاسلكي",
+  "kind_en": "Intrusion detector",
+  "kind_ar": "كاشف تسلل",
+  "blurb_en": "Covers a room and calls the hub the moment someone is in it out of hours. Tuned to ignore a cat or a small dog, so a site with animals is not woken by its own alarm every night.",
+  "blurb_ar": "يغطي الغرفة ويُبلّغ اللوحة فور دخول أحد إليها خارج أوقات العمل. مضبوط لتجاهل القطط والكلاب الصغيرة، فلا يوقَظ الموقع الذي فيه حيوانات بإنذاره كل ليلة.",
+  "highlights": [
+    {
+      "en": "No cabling through finished walls",
+      "ar": "بلا تمديدات في الجدران المشطّبة"
+    },
+    {
+      "en": "Ignores pets under 20 kg",
+      "ar": "يتجاهل الحيوانات دون 20 كجم"
+    },
+    {
+      "en": "Reports its own battery before it dies",
+      "ar": "يُبلّغ عن بطاريته قبل نفادها"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Detection range",
+      "label_ar": "مدى الكشف",
+      "value_en": "12 m, 88&deg; field",
+      "value_ar": "12 م، مجال 88&deg;"
+    },
+    {
+      "label_en": "Pet immunity",
+      "label_ar": "مناعة الحيوانات",
+      "value_en": "Animals to 20 kg",
+      "value_ar": "حيوانات حتى 20 كجم"
+    },
+    {
+      "label_en": "Battery life",
+      "label_ar": "عمر البطارية",
+      "value_en": "Up to 5 years",
+      "value_ar": "حتى 5 سنوات"
+    },
+    {
+      "label_en": "Tamper",
+      "label_ar": "الحماية من العبث",
+      "value_en": "Case and wall tamper",
+      "value_ar": "حماية الغطاء والتثبيت"
+    },
+    {
+      "label_en": "Mounting",
+      "label_ar": "التركيب",
+      "value_en": "Wall or corner bracket",
+      "value_ar": "حامل جداري أو ركني"
+    }
+  ]
+}

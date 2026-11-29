@@ -1,0 +1,72 @@
+{
+  "slug": "four-door-controller",
+  "published": true,
+  "order": 90,
+  "cat": "access-control",
+  "icon": "cog",
+  "featured": true,
+  "name_en": "Four-Door Access Controller",
+  "name_ar": "لوحة تحكم بالدخول لأربعة أبواب",
+  "kind_en": "Door controller",
+  "kind_ar": "لوحة تحكم بالأبواب",
+  "blurb_en": "The panel that decides whether a door opens. Keeps its rules and its event log locally, so the doors carry on working correctly when the network or the server is down.",
+  "blurb_ar": "اللوحة التي تقرّر ما إذا كان الباب سيُفتح. تحتفظ بالصلاحيات وسجلّ الأحداث محلياً، فتستمر الأبواب في العمل بشكل صحيح عند تعطّل الشبكة أو الخادم.",
+  "highlights": [
+    {
+      "en": "Doors keep working if the network drops",
+      "ar": "تستمر الأبواب في العمل عند انقطاع الشبكة"
+    },
+    {
+      "en": "Releases every door on a fire alarm",
+      "ar": "يفتح جميع الأبواب عند إنذار الحريق"
+    },
+    {
+      "en": "Encrypted reader wiring (OSDP)",
+      "ar": "توصيل مشفّر للقارئات (OSDP)"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Doors",
+      "label_ar": "الأبواب",
+      "value_en": "4 doors, 8 readers",
+      "value_ar": "4 أبواب، 8 قارئات"
+    },
+    {
+      "label_en": "Cardholders",
+      "label_ar": "حاملو البطاقات",
+      "value_en": "Up to 100,000",
+      "value_ar": "حتى 100,000"
+    },
+    {
+      "label_en": "Event buffer",
+      "label_ar": "سجلّ الأحداث",
+      "value_en": "300,000 events offline",
+      "value_ar": "300,000 حدث دون اتصال"
+    },
+    {
+      "label_en": "Reader protocol",
+      "label_ar": "بروتوكول القارئ",
+      "value_en": "OSDP and Wiegand",
+      "value_ar": "OSDP و Wiegand"
+    },
+    {
+      "label_en": "Network",
+      "label_ar": "الشبكة",
+      "value_en": "TCP/IP",
+      "value_ar": "TCP/IP"
+    },
+    {
+      "label_en": "Fire interface",
+      "label_ar": "واجهة الحريق",
+      "value_en": "Fail-safe release input",
+      "value_ar": "مدخل فتح عند الإنذار"
+    },
+    {
+      "label_en": "Power",
+      "label_ar": "التغذية",
+      "value_en": "12 V DC with battery backup",
+      "value_ar": "12 فولت مع بطارية احتياطية"
+    }
+  ]
+}

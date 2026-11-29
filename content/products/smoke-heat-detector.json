@@ -1,0 +1,60 @@
+{
+  "slug": "smoke-heat-detector",
+  "published": true,
+  "order": 80,
+  "cat": "intrusion-fire",
+  "icon": "flame",
+  "featured": true,
+  "name_en": "Wireless Smoke &amp; Heat Detector",
+  "name_ar": "كاشف دخان وحرارة لاسلكي",
+  "kind_en": "Fire detector",
+  "kind_ar": "كاشف حريق",
+  "blurb_en": "Two ways of noticing a fire in one device — smoke, and a rise in temperature — because each misses fires the other catches. Sounds the whole set at once, not just the one that tripped.",
+  "blurb_ar": "طريقتان لاكتشاف الحريق في جهاز واحد — الدخان وارتفاع الحرارة — لأن كلاً منهما يفوته ما يكتشفه الآخر. ويُطلق الإنذار في جميع الكواشف معاً، لا في الذي رصد الحريق فقط.",
+  "highlights": [
+    {
+      "en": "Smoke and heat sensing in one unit",
+      "ar": "استشعار الدخان والحرارة في وحدة واحدة"
+    },
+    {
+      "en": "All detectors sound together",
+      "ar": "تُطلق جميع الكواشف الإنذار معاً"
+    },
+    {
+      "en": "Alerts the phone as well as the room",
+      "ar": "ينبّه الهاتف كما ينبّه الغرفة"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Sensors",
+      "label_ar": "المستشعرات",
+      "value_en": "Optical smoke plus 60 &deg;C heat",
+      "value_ar": "دخان بصري مع حرارة 60 &deg;م"
+    },
+    {
+      "label_en": "Sounder",
+      "label_ar": "الصفّارة",
+      "value_en": "85 dB at 3 m",
+      "value_ar": "85 ديسيبل على بُعد 3 م"
+    },
+    {
+      "label_en": "Interlink",
+      "label_ar": "الترابط",
+      "value_en": "All detectors sound together",
+      "value_ar": "إطلاق متزامن لجميع الكواشف"
+    },
+    {
+      "label_en": "Battery life",
+      "label_ar": "عمر البطارية",
+      "value_en": "Up to 4 years",
+      "value_ar": "حتى 4 سنوات"
+    },
+    {
+      "label_en": "Self-test",
+      "label_ar": "الفحص الذاتي",
+      "value_en": "Automatic, reports faults",
+      "value_ar": "تلقائي، ويُبلّغ عن الأعطال"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "fingerprint-card-reader",
+  "published": true,
+  "order": 100,
+  "cat": "access-control",
+  "icon": "check",
+  "featured": false,
+  "name_en": "Fingerprint &amp; Card Reader",
+  "name_ar": "قارئ بصمة وبطاقة",
+  "kind_en": "Door reader",
+  "kind_ar": "قارئ أبواب",
+  "blurb_en": "A reader for doors where a borrowed card is a real risk. Takes a fingerprint, a card, or both together where the area warrants it, and is rated for an outdoor doorway.",
+  "blurb_ar": "قارئ للأبواب التي تشكّل فيها البطاقة المُعارة خطراً فعلياً. يقبل البصمة أو البطاقة أو كليهما معاً حيث تستدعي المنطقة ذلك، وهو مصنّف للاستخدام في المداخل الخارجية.",
+  "highlights": [
+    {
+      "en": "A fingerprint cannot be lent to a colleague",
+      "ar": "لا يمكن إعارة البصمة لزميل"
+    },
+    {
+      "en": "Card and fingerprint together for sensitive doors",
+      "ar": "بطاقة وبصمة معاً للأبواب الحسّاسة"
+    },
+    {
+      "en": "Rated for an outdoor doorway",
+      "ar": "مصنّف للمداخل الخارجية"
+    }
+  ],
+  "specs": [
+    {
+      "label_en": "Fingerprint capacity",
+      "label_ar": "سعة البصمات",
+      "value_en": "3,000 templates",
+      "value_ar": "3000 بصمة"
+    },
+    {
+      "label_en": "Card types",
+      "label_ar": "أنواع البطاقات",
+      "value_en": "MIFARE and DESFire",
+      "value_ar": "MIFARE و DESFire"
+    },
+    {
+      "label_en": "Verification",
+      "label_ar": "التحقق",
+      "value_en": "Under 1 second",
+      "value_ar": "أقل من ثانية"
+    },
+    {
+      "label_en": "Protocol",
+      "label_ar": "البروتوكول",
+      "value_en": "OSDP or Wiegand",
+      "value_ar": "OSDP أو Wiegand"
+    },
+    {
+      "label_en": "Weather rating",
+      "label_ar": "مقاومة الطقس",
+      "value_en": "IP65",
+      "value_ar": "IP65"
+    }
+  ]
+}
