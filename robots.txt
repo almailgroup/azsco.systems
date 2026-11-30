@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 # The content editor is a private tool, not a page worth indexing.
 Disallow: /admin/
+# Source content and the Wix archive are repository data, not pages.
+Disallow: /content/
 
 Sitemap: https://www.azsco.systems/sitemap.xml
