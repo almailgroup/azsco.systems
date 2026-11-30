@@ -185,8 +185,9 @@ The phone layout is not the desktop layout stacked. Breakpoints at 1040px, 768px
 ## Deployment notes
 
 - **`CNAME`** is set to `azsco.systems`. Point the Pages custom domain at the same name.
-- **The Worker's `ALLOWED_ORIGIN` must include this domain** (`https://www.azsco.systems,https://azsco.systems`)
-  or both the assistant and the quote form will be refused from the live site.
+- **The Worker's `ALLOWED_ORIGIN` must include this domain** (`https://azsco.systems,https://www.azsco.systems`)
+  or both the assistant and the quote form will be refused from the live site. The apex is
+  the canonical host — `www` 301s to it — but list both while DNS settles.
 - **Contact details** — phone, `info@` and `sales@` mailboxes, address and social links are
   real-world data carried over unchanged; they are not a function of which domain serves the site.
 - **Social links** — placeholder `#` hrefs remain for any profile not yet set.

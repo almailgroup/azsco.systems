@@ -159,7 +159,10 @@ def t(pair, lang):
 def lang_attrs(lang):
     return 'lang="ar" dir="rtl"' if lang == "ar" else 'lang="en" dir="ltr"'
 
-SITE_URL = "https://www.azsco.systems"
+# The apex is the canonical host: CNAME holds "azsco.systems" and GitHub Pages
+# 301s www -> apex, so every canonical, hreflang, og:url and sitemap entry has
+# to name the apex or it points search engines at a redirect.
+SITE_URL = "https://azsco.systems"
 
 # Every page lives in its own directory (about/index.html, ar/services/index.html,
 # ...) so the address bar never shows ".html" or the word "index" -- the

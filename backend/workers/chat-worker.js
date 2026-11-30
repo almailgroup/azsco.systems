@@ -21,7 +21,7 @@
  *                   land in. Without it the route answers 503 and the form
  *                   tells the visitor to phone instead of silently losing it.
  *   ALLOWED_ORIGIN  plain variable, strongly recommended: comma-separated
- *                   origins, e.g. "https://www.azsco.systems,https://azsco.systems".
+ *                   origins, e.g. "https://azsco.systems,https://www.azsco.systems".
  *                   Requests from anywhere else are refused before either API
  *                   is called. Leave it unset and anyone can point their own
  *                   site at this worker and spend the quota.

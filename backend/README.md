@@ -36,7 +36,7 @@ This proxy adds the API key server-side, so it never reaches the browser.
 | --- | --- | --- |
 | `GEMINI_API_KEY` | yes | From <https://aistudio.google.com/apikey>. Set it as a secret, never in a file. |
 | `GEMINI_MODEL` | no | Defaults to `gemini-2.5-flash`. See <https://ai.google.dev/gemini-api/docs/models> for current free-tier models and rate limits. |
-| `ALLOWED_ORIGIN` | recommended | Comma-separated origins, e.g. `https://www.azsco.systems`. Without it any site can call your endpoint and spend your quota. |
+| `ALLOWED_ORIGIN` | recommended | Comma-separated origins, e.g. `https://azsco.systems`. Without it any site can call your endpoint and spend your quota. |
 
 ## Deploying on Vercel
 
@@ -49,7 +49,7 @@ run the commands from inside `backend/`) so it finds `api/chat.js`:
 cd backend
 vercel deploy
 vercel env add GEMINI_API_KEY         # paste the key when prompted
-vercel env add ALLOWED_ORIGIN         # https://www.azsco.systems
+vercel env add ALLOWED_ORIGIN         # https://azsco.systems
 ```
 
 The function is then served at `/api/chat` on whatever domain Vercel gives
@@ -71,7 +71,7 @@ straight from the dashboard with no CLI or Node install:
 4. **Settings → Variables and Secrets → Add.** Add `GEMINI_API_KEY` as a
    *secret* with your free key from <https://aistudio.google.com/apikey>.
    Add `ALLOWED_ORIGIN` as a plain variable set to
-   `https://www.azsco.systems,https://azsco.systems` — the worker refuses any other
+   `https://azsco.systems,https://www.azsco.systems` — the worker refuses any other
    origin before calling Gemini, so without it anyone can point their own site
    at your worker and spend the quota. For the contact form, also add
    `WEB3FORMS_KEY` as a *secret*. Save and deploy again.

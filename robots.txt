@@ -5,4 +5,4 @@ Disallow: /admin/
 # Source content and the Wix archive are repository data, not pages.
 Disallow: /content/
 
-Sitemap: https://www.azsco.systems/sitemap.xml
+Sitemap: https://azsco.systems/sitemap.xml
