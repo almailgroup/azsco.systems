@@ -684,7 +684,8 @@ li{margin-bottom:.45em}
   background:var(--accent-soft);color:var(--accent-strong);display:grid;place-items:center;
 }
 .info-card .ico svg{width:22px;height:22px}
-.info-card h4{margin-bottom:5px;font-size:1.02rem}
+.info-card .info-body{min-width:0;flex:1 1 auto}
+.info-card h3,.info-card h4{margin-bottom:5px;font-size:1.02rem}
 .info-card p,.info-card a{font-size:.95rem;margin:0;color:var(--body);display:block}
 .info-card .info-note{
   display:block;font-size:.78rem;color:var(--muted);
@@ -847,7 +848,7 @@ li{margin-bottom:.45em}
 @media (max-width:1100px){
   :root{--head:74px}
   .brand-logo{height:50px}
-  .nav,.header-cta .btn{display:none}
+  .nav,.site-header nav,.header-cta .btn{display:none}
   .burger{display:grid}
   .mobile-nav{display:block}
   .backdrop.is-open{display:block}
@@ -984,9 +985,20 @@ li{margin-bottom:.45em}
 
 @media (max-width:400px){
   .wrap{padding:0 16px}
-  .brand-logo{height:44px}
+  .brand-logo{height:auto;width:124px}
+  .site-header .wrap{gap:12px}
   .card{padding:22px 18px}
   .mobile-bar a{font-size:.74rem;letter-spacing:.06em;gap:7px}
+}
+
+/* 320px-class phones (iPhone SE, folded handsets): the header row is the
+   tightest thing on the page, so give the brand mark and the action cluster
+   one more step down rather than let the page scroll sideways. */
+@media (max-width:360px){
+  .brand-logo{height:auto;width:98px}
+  .header-cta{gap:10px}
+  .lang-switch--head{padding:10px}
+  .site-footer .brand-logo{height:auto;width:168px}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -1644,14 +1656,19 @@ li{margin-bottom:.45em}
   display:inline-flex;align-items:center;justify-content:center;
   width:16px;height:16px;border:1.5px solid var(--ink);border-radius:50%;
   font-size:.7rem;font-weight:700;flex:none}
-.form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+/* Honeypot: hidden from people, still fillable by a bot. It must not be
+   parked at left:-9999px — in RTL that is the scrollable direction, so the
+   Arabic form grew a 9999px horizontal scrollbar. Clip it in place. */
+.form .hp{position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);border:0;opacity:0}
 .form-note{font-size:.82rem;color:var(--muted);margin:16px 0 0;line-height:1.6}
 .form-msg{font-size:.9rem;font-weight:600;color:var(--ink);margin:16px 0 0}
 .form-msg:empty{margin:0}
 
 /* ---------- contact ---------- */
-.contact-wrap{display:grid;grid-template-columns:1.5fr .9fr;gap:52px;align-items:start}
-.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);
+  gap:52px;align-items:start}
+.contact-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .contact-aside{
   border:1px solid var(--line);border-radius:var(--radius-lg);
   padding:32px;background:var(--bg-alt);
@@ -1683,7 +1700,7 @@ li{margin-bottom:.45em}
   .filters legend{width:100%}
   .f-check{padding:6px 0}
   .p-detail-grid,.p-info,.quote-wrap,.cat-intro,.contact-wrap{
-    grid-template-columns:1fr;gap:36px;
+    grid-template-columns:minmax(0,1fr);gap:36px;
   }
   .hero--catalogue .wrap{grid-template-columns:1fr;gap:44px}
   .hero-pick{max-width:560px}
@@ -1694,7 +1711,7 @@ li{margin-bottom:.45em}
   .cat-grid,.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .brand-row{grid-template-columns:repeat(2,minmax(0,1fr))}
   .p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .contact-cards{grid-template-columns:1fr}
+  .contact-cards{grid-template-columns:minmax(0,1fr)}
   .quote-btn .quote-btn-text{display:none}
   .quote-btn{padding:11px 13px}
   .nf{padding:76px 0}

@@ -266,10 +266,14 @@ I["globe"] = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
               '<path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"/></svg>')
 def logo(variant="dark"):
     """Brand lockup. `dark` is the black artwork for light backgrounds;
-    `light` is the white artwork used on dark backgrounds (the footer)."""
-    src = "AZSCO_Logo_white.png" if variant == "light" else "AZSCO_Logo.png"
+    `light` is the white artwork used on dark backgrounds (the footer).
+
+    The artwork is the official AZSCO Systems lockup: the pixel motif and the
+    keyhole A, the AZSCO wordmark, and SYSTEMS beneath it. It is three times as
+    wide as it is tall, where the previous placeholder was about two."""
+    src = "AZSCO_Systems_Logo_white.png" if variant == "light" else "AZSCO_Systems_Logo.png"
     return ('<img class="brand-logo" src="assets/img/%s" '
-            'alt="AZSCO Security" width="347" height="160">' % src)
+            'alt="AZSCO Systems" width="602" height="200">' % src)
 
 
 # ============================================================ shared strings
@@ -277,7 +281,7 @@ COMPANY   = ("AZSCO Security Services Company", "شركة أزكو لخدمات 
 # The company's own profile document: "Azsco Security Services LLC, formerly
 # known as Almail Zone Security Services." Used once, in the About page story.
 FORMER_NAME = ("Almail Zone Security Services", "شركة الميل زون للخدمات الأمنية")
-SITE_NAME = ("AZSCO Security", "أزسكو للأمن")
+SITE_NAME = ("AZSCO Systems", "أزسكو للأنظمة")
 TAGLINE   = ("Security &amp; Guarding", "الأمن والحراسة")
 ADDRESS_1L = ("Floor 27B, Kuwait Building Tower, Fahad Al Salem St., Qibla, Kuwait",
               "الدور 27B، برج مبنى الكويت، شارع فهد السالم، القبلة، الكويت")
@@ -1201,7 +1205,7 @@ def header(lang, fname):
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{link(lang, "index.html")}" aria-label="{t(UI["home_label"], lang)}">
-      <img class="brand-logo" src="{a}assets/img/AZSCO_Logo.png" alt="{t(SITE_NAME, lang)}" width="347" height="160">
+      <img class="brand-logo" src="{a}assets/img/AZSCO_Systems_Logo.png" alt="{t(SITE_NAME, lang)}" width="602" height="200">
     </a>
 
     <nav aria-label="{t(UI["main_nav"], lang)}">
@@ -1218,7 +1222,7 @@ def header(lang, fname):
 <div class="backdrop"></div>
 <nav class="mobile-nav" id="mobile-nav" aria-label="{t(UI["mob_nav"], lang)}">
   <div class="mobile-nav-head">
-    <img class="brand-logo" src="{a}assets/img/AZSCO_Logo.png" alt="{t(SITE_NAME, lang)}" width="347" height="160">
+    <img class="brand-logo" src="{a}assets/img/AZSCO_Systems_Logo.png" alt="{t(SITE_NAME, lang)}" width="602" height="200">
     <button class="close" type="button" aria-label="{t(UI["menu_close"], lang)}">{I["close"]}</button>
   </div>
       {mobile_nav(lang)}
@@ -1285,7 +1289,7 @@ def footer(lang):
     <div class="footer-grid">
       <div>
         <a class="brand" href="{link(lang, "index.html")}" aria-label="{t(UI["home_label"], lang)}">
-          <img class="brand-logo" src="{a}assets/img/AZSCO_Logo_white.png" alt="{t(SITE_NAME, lang)}" width="347" height="160">
+          <img class="brand-logo" src="{a}assets/img/AZSCO_Systems_Logo_white.png" alt="{t(SITE_NAME, lang)}" width="602" height="200">
         </a>
         <p>{t(FOOTER["blurb"], lang)}</p>
         <div class="footer-social">
@@ -2137,25 +2141,33 @@ def build_contact(lang):
     <div class="contact-cards">
       <article class="info-card reveal">
         <span class="ico">{I["pin"]}</span>
-        <h3>{t(C["office"], lang)}</h3>
-        <p><a href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{t(ADDRESS_BR, lang)}</a></p>
+        <div class="info-body">
+          <h3>{t(C["office"], lang)}</h3>
+          <p><a href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{t(ADDRESS_BR, lang)}</a></p>
+        </div>
       </article>
       <article class="info-card reveal" data-delay="80">
         <span class="ico">{I["phone"]}</span>
-        <h3>{t(C["phone_h"], lang)}</h3>
-        <p><a href="tel:{PHONE_HREF}" dir="ltr">{PHONE}</a></p>
-        <p class="muted">{t(C["emerg"], lang)}</p>
+        <div class="info-body">
+          <h3>{t(C["phone_h"], lang)}</h3>
+          <p><a href="tel:{PHONE_HREF}" dir="ltr">{PHONE}</a></p>
+          <p class="muted">{t(C["emerg"], lang)}</p>
+        </div>
       </article>
       <article class="info-card reveal" data-delay="160">
         <span class="ico">{I["mail"]}</span>
-        <h3>{t(C["email_h"], lang)}</h3>
-        <p><a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a></p>
-        <p><a href="mailto:{EMAIL_SALES}" dir="ltr">{EMAIL_SALES}</a></p>
+        <div class="info-body">
+          <h3>{t(C["email_h"], lang)}</h3>
+          <p><a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a></p>
+          <p><a href="mailto:{EMAIL_SALES}" dir="ltr">{EMAIL_SALES}</a></p>
+        </div>
       </article>
       <article class="info-card reveal" data-delay="240">
         <span class="ico">{I["clock"]}</span>
-        <h3>{t(C["hours_h"], lang)}</h3>
-        <p>{t(HOURS_FOOT, lang)}</p>
+        <div class="info-body">
+          <h3>{t(C["hours_h"], lang)}</h3>
+          <p>{t(HOURS_FOOT, lang)}</p>
+        </div>
       </article>
     </div>
 
@@ -2256,7 +2268,7 @@ def header(lang, fname):
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{link(lang, "index.html")}" aria-label="{t(UI["home_label"], lang)}">
-      <img class="brand-logo" src="{a}assets/img/AZSCO_Logo.png" alt="{t(SITE_NAME, lang)}" width="347" height="160">
+      <img class="brand-logo" src="{a}assets/img/AZSCO_Systems_Logo.png" alt="{t(SITE_NAME, lang)}" width="602" height="200">
     </a>
 
     <nav aria-label="{t(UI["main_nav"], lang)}">
@@ -2279,7 +2291,7 @@ def header(lang, fname):
 <div class="backdrop"></div>
 <nav class="mobile-nav" id="mobile-nav" aria-label="{t(UI["mob_nav"], lang)}">
   <div class="mobile-nav-head">
-    <img class="brand-logo" src="{a}assets/img/AZSCO_Logo.png" alt="{t(SITE_NAME, lang)}" width="347" height="160">
+    <img class="brand-logo" src="{a}assets/img/AZSCO_Systems_Logo.png" alt="{t(SITE_NAME, lang)}" width="602" height="200">
     <button class="close" type="button" aria-label="{t(UI["menu_close"], lang)}">{I["close"]}</button>
   </div>
       {mobile_nav(lang)}
@@ -2306,7 +2318,7 @@ def footer(lang):
     <div class="footer-grid">
       <div>
         <a class="brand" href="{link(lang, "index.html")}" aria-label="{t(UI["home_label"], lang)}">
-          <img class="brand-logo" src="{a}assets/img/AZSCO_Logo_white.png" alt="{t(SITE_NAME, lang)}" width="347" height="160">
+          <img class="brand-logo" src="{a}assets/img/AZSCO_Systems_Logo_white.png" alt="{t(SITE_NAME, lang)}" width="602" height="200">
         </a>
         <p>{t(FOOTER["blurb"], lang)}</p>
         <div class="footer-social">
