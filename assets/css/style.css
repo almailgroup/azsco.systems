@@ -132,8 +132,6 @@ li{margin-bottom:.45em}
   font-size:.74rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
   color:var(--accent-strong);margin:0 0 14px;
 }
-.eyebrow::before{content:"";width:28px;height:2px;background:var(--accent)}
-.center .eyebrow::after{content:"";width:28px;height:2px;background:var(--accent)}
 .section--dark .eyebrow{color:var(--accent)}
 
 .sec-head{max-width:720px;margin-bottom:56px}
@@ -1051,7 +1049,6 @@ li{margin-bottom:.45em}
 [dir="rtl"] .m-sub a{border-left:0;border-right:2px solid var(--line);padding:10px 16px 10px 2px}
 [dir="rtl"] .m-sub a:hover{border-right-color:var(--ink)}
 [dir="rtl"] .site-footer h4::after{left:auto;right:0}
-[dir="rtl"] .eyebrow::before,[dir="rtl"] .center .eyebrow::after{transform:none}
 [dir="rtl"] .card::after{transform-origin:right}
 [dir="rtl"] .visual-badge{right:auto;left:-16px}
 [dir="rtl"] .to-top{right:auto;left:24px}
@@ -1323,11 +1320,11 @@ li{margin-bottom:.45em}
 }
 .quote-btn:hover .quote-count{background:#fff;color:var(--ink)}
 
-/* .eyebrow is inline-flex with a rule as its ::before, but never sized a
-   child icon -- nothing on the services site put one inside. The catalogue
-   hero does, so give it a size rather than letting it take its intrinsic one. */
+/* .eyebrow never sized a child icon -- nothing on the services site put one
+   inside. The catalogue hero does, so give it a size rather than letting it
+   take its intrinsic one. The gap below is what spaces that icon from the
+   text; the rule that used to sit in front of both is gone. */
 .eyebrow svg{width:16px;height:16px;flex:none}
-.eyebrow::before{flex:none}
 
 /* ---------- catalogue hero ---------- */
 /* Two columns rather than the services site's single centred column: the
